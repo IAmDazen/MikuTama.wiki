@@ -13,6 +13,10 @@ Miku Cake - Snack
 
 Miku Melon Soda - Snack
 
+***
+
+Fish - Snack
+
 # ITEMS
 Uhhhh I Haven't Made Any Yet But I Guess The Mic Is Vocaloid Related?
 
