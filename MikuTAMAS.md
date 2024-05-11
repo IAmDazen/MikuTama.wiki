@@ -3,8 +3,10 @@ V20 - To get miku I'm pretty sure the tama has to be male due to the tamasma it'
 
 ***
 
-V30+ - To Get Hatsune Miku You Need To Feed A FemaleTama The Leek The Most
+V30+ - To Get Hatsune Miku You Need To Feed A Female Tama A Leek The Most
 # MIKU - SAKURAI
-To Get Sakurai Miku You Need To Feed A Female Tama Miku Cake The Most
+To Get Sakurai Miku You Need To Feed A Female Tama The Miku Cake The Most
 # KAGAMINE - RIN
-To Get Rin You Need To Feed Female Orange The Most
+To Get Rin You Need To Feed A Female Tama An Orange The Most
+# LUKA MERGURINE
+To Get Luka You Need To Feed A Female Tama A Fish The Most
